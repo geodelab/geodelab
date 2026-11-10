@@ -4,7 +4,7 @@
 Hi, I'm **Ganesh Kumar** 👋  
 🚀 Architecting Data & AI Platforms at Scale on AWS  
 
-A **Solutions Architect @ Zeb Consulting** specializing in **cloud-native data platforms, AI, and enterprise-scale architecture**.
+A **Solutions Architect @ Aivar Innovations** specializing in **cloud-native data platforms, AI, and enterprise-scale architecture**.
 
 I design and build **secure, scalable, and cost-optimized data & AI solutions on AWS**, combining **data engineering, analytics, and Generative AI**.
 
